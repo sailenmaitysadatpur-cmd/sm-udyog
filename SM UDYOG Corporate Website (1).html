@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SM UDYOG | Prop. Mrs. Munmun Debnath | Heavy Electrical & Precision Engineering</title>
+    <!-- Tailwind CSS for responsive layout and styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            800: '#1e293b',
+                            900: '#0f172a',
+                            950: '#090d16',
+                        },
+                        amber: {
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-amber-500 selection:text-white">
+
+    <!-- Top Utility Bar -->
+    <div class="bg-navy-950 text-slate-300 text-xs py-2 border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="font-medium text-amber-400">
+                Proprietor: Mrs. MUNMUN DEBNATH &bull; Howrah, West Bengal
+            </div>
+            <div class="flex items-center gap-5">
+                <a href="tel:+918777802477" class="hover:text-amber-400 transition">+91 8777802477</a>
+                <a href="mailto:sm.udyog@yahoo.com" class="hover:text-amber-400 transition">sm.udyog@yahoo.com</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-20 flex items-center justify-between gap-4">
+            <a href="#home" class="flex items-center gap-3">
+                <div id="logoBox" class="w-12 h-12 rounded-xl bg-navy-900 border border-amber-500/40 flex items-center justify-center overflow-hidden shrink-0">
+                    <!-- Default inline SVG emblem (replaceable locally via Set Logo) -->
+                    <svg id="defaultLogoSvg" class="w-9 h-9" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="24" cy="24" r="21" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="3 2"/>
+                        <path d="M24 7L26.2 11.2H30.5L33.5 8.2L36.8 11.5L33.8 14.5V18.8L38 21V25.5L33.8 27.7V32L36.8 35L33.5 38.3L30.5 35.3H26.2L24 39.5L21.8 35.3H17.5L14.5 38.3L11.2 35L14.2 32V27.7L10 25.5V21L14.2 18.8V14.5L11.2 11.5L14.5 8.2L17.5 11.2H21.8L24 7Z" fill="#1e293b" stroke="#f59e0b" stroke-width="1.8"/>
+                        <circle cx="24" cy="23.2" r="8.5" fill="#0f172a"/>
+                        <path d="M25.5 16.5L19.5 24H24L22.5 30L28.5 22.5H24L25.5 16.5Z" fill="#f59e0b"/>
+                    </svg>
+                    <img id="uploadedLogoImg" alt="SM UDYOG Logo" class="hidden w-full h-full object-contain bg-white p-1">
+                </div>
+                <div>
+                    <span class="font-heading font-extrabold text-2xl tracking-tight text-navy-900 block leading-none">
+                        SM <span class="text-amber-600">UDYOG</span>
+                    </span>
+                    <span class="text-[11px] font-semibold text-slate-600 block mt-1">
+                        Prop. Mrs. Munmun Debnath
+                    </span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-700">
+                <a href="#about" class="hover:text-amber-600 transition">Profile</a>
+                <a href="#catalog" class="hover:text-amber-600 transition">Catalog (20)</a>
+                <a href="#contact" class="hover:text-amber-600 transition">Units & Contact</a>
+            </nav>
+
+            <div class="flex items-center gap-2">
+                <label for="logoInput" class="cursor-pointer inline-flex items-center gap-1.5 text-xs font-semibold text-slate-700 bg-slate-100 hover:bg-amber-50 border border-slate-200 px-3 py-2 rounded-lg transition">
+                    <i data-lucide="image-plus" class="w-4 h-4 text-amber-600"></i>
+                    <span class="hidden sm:inline">Set Logo</span>
+                    <input type="file" id="logoInput" accept="image/*" class="hidden">
+                </label>
+                <a href="#contact" class="inline-flex items-center gap-1.5 bg-amber-600 hover:bg-amber-500 text-white text-xs sm:text-sm font-semibold px-4 py-2.5 rounded-lg transition">
+                    <span>Inquiry</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-navy-900 text-white py-16 sm:py-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-8 space-y-5">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-slate-800 border border-amber-500/40 text-amber-400 text-xs font-semibold uppercase tracking-wide">
+                    Vendor & Supplier Company Profile
+                </div>
+                <h1 class="font-heading text-3xl sm:text-5xl font-extrabold leading-tight">
+                    Heavy Electrical, Flameproof Couplers &amp; <span class="text-amber-400">Precision Machined</span> Components
+                </h1>
+                <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+                    <strong>SM UDYOG</strong> is a Howrah-based industrial engineering enterprise led by Sole Proprietor <strong>Mrs. Munmun Debnath</strong>, supplying bulk and custom OEM components across India.
+                </p>
+                <div class="flex flex-wrap gap-3 pt-2">
+                    <a href="#catalog" class="bg-amber-600 hover:bg-amber-500 text-white font-semibold px-6 py-3 rounded-lg text-sm transition">
+                        View Brief Catalog
+                    </a>
+                    <a href="#contact" class="bg-slate-800 hover:bg-slate-700 text-white border border-slate-600 font-semibold px-6 py-3 rounded-lg text-sm transition">
+                        Contact &amp; Units
+                    </a>
+                </div>
+            </div>
+
+            <div class="lg:col-span-4 bg-slate-800/80 border border-slate-700 rounded-2xl p-6 space-y-4 text-sm">
+                <div class="border-b border-slate-700 pb-3">
+                    <div class="text-xs uppercase tracking-wider text-amber-400 font-semibold">Enterprise Desk</div>
+                    <div class="font-heading font-bold text-lg text-white mt-0.5">SM UDYOG</div>
+                </div>
+                <div><span class="text-slate-400 block text-xs">Proprietor</span><strong class="text-white">Mrs. Munmun Debnath</strong></div>
+                <div><span class="text-slate-400 block text-xs">Phone / WhatsApp</span><a href="tel:+918777802477" class="text-amber-400 font-semibold">+91 8777802477</a></div>
+                <div><span class="text-slate-400 block text-xs">Email</span><a href="mailto:sm.udyog@yahoo.com" class="text-amber-400 font-semibold">sm.udyog@yahoo.com</a></div>
+                <div><span class="text-slate-400 block text-xs">Manufacturing Hubs</span><span class="text-slate-200">Bargachia &amp; Santragachi, Howrah</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proprietor's Profile & Social Responsibility -->
+    <section id="about" class="py-16 bg-white border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <div class="lg:col-span-7 space-y-4">
+                <span class="text-amber-600 font-semibold text-xs uppercase tracking-wider">Proprietor&apos;s Profile &amp; Vision</span>
+                <h2 class="font-heading text-2xl sm:text-3xl font-extrabold text-navy-900">
+                    Self-Reliant Entrepreneurship &amp; Social Responsibility
+                </h2>
+                <p class="text-slate-600 leading-relaxed">
+                    <strong>Mrs. Munmun Debnath</strong>, Sole Proprietor of <strong>SM UDYOG</strong>, is a determined woman entrepreneur driven by the aspiration to build a self-reliant industrial enterprise. Through dedicated leadership and hands-on focus on quality manufacturing, she has grown SM UDYOG into a dependable partner for heavy electrical and precision-machined hardware.
+                </p>
+                <p class="text-slate-600 leading-relaxed">
+                    Beyond commercial growth, she views entrepreneurship as a meaningful vehicle for <strong>social responsibility</strong>—creating stable employment opportunities, supporting skill development in Howrah, and contributing to inclusive local livelihoods.
+                </p>
+            </div>
+
+            <div class="lg:col-span-5 bg-slate-50 border border-slate-200 rounded-2xl p-6 space-y-4">
+                <h3 class="font-heading font-bold text-lg text-navy-900">Core Capabilities</h3>
+                <ul class="space-y-2.5 text-sm text-slate-700">
+                    <li class="flex items-start gap-2.5">
+                        <i data-lucide="check-circle-2" class="w-4 h-4 text-amber-600 shrink-0 mt-0.5"></i>
+                        <span><strong>Electrical &amp; Mining Gear:</strong> 400A plugs/sockets, R-Y-B FRP couplers, flameproof boxes.</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                        <i data-lucide="check-circle-2" class="w-4 h-4 text-amber-600 shrink-0 mt-0.5"></i>
+                        <span><strong>Precision CNC &amp; Sheet Metal:</strong> Stepped pins, slotted linkages, laser-cut index rings.</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                        <i data-lucide="check-circle-2" class="w-4 h-4 text-amber-600 shrink-0 mt-0.5"></i>
+                        <span><strong>Surface Finishing &amp; QA:</strong> Zinc/gold passivation, electro-tinning, grey enamel, thread gauging.</span>
+                    </li>
+                    <li class="flex items-start gap-2.5">
+                        <i data-lucide="check-circle-2" class="w-4 h-4 text-amber-600 shrink-0 mt-0.5"></i>
+                        <span><strong>Bulk &amp; Custom OEM:</strong> Pan-India supply from two Howrah manufacturing units.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brief Product Catalog Overview -->
+    <section id="catalog" class="py-16 bg-slate-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+                <div>
+                    <span class="text-amber-600 font-semibold text-xs uppercase tracking-wider">Product Catalog Overview</span>
+                    <h2 class="font-heading text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1">
+                        Brief Product Range (20 Items)
+                    </h2>
+                </div>
+                <input id="searchInput" type="search" placeholder="Filter products..."
+                    class="w-full sm:w-64 px-4 py-2.5 rounded-lg border border-slate-300 bg-white text-sm focus:outline-none focus:ring-2 focus:ring-amber-500">
+            </div>
+
+            <div class="bg-white rounded-2xl border border-slate-200 overflow-x-auto shadow-sm">
+                <table class="w-full text-left border-collapse text-sm">
+                    <thead>
+                        <tr class="bg-navy-900 text-white text-xs uppercase tracking-wider">
+                            <th class="py-3.5 px-4 w-14">#</th>
+                            <th class="py-3.5 px-4">Product Name</th>
+                            <th class="py-3.5 px-4">Brief Description</th>
+                            <th class="py-3.5 px-4 w-28 text-right">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="catalogBody" class="divide-y divide-slate-200">
+                        <!-- Populated via JS -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Units & Direct Contact -->
+    <section id="contact" class="py-16 bg-white border-t border-slate-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <div class="lg:col-span-5 bg-navy-900 text-white rounded-2xl p-7 space-y-4 text-sm">
+                <h2 class="font-heading text-xl font-bold text-white">Manufacturing Units &amp; Contact</h2>
+                <p><strong class="text-amber-400">Enterprise:</strong> SM UDYOG</p>
+                <p><strong class="text-amber-400">Proprietor:</strong> Mrs. MUNMUN DEBNATH</p>
+                <p><strong class="text-amber-400">Unit I:</strong> Bargachia, JB Pur, Howrah, West Bengal</p>
+                <p><strong class="text-amber-400">Unit II:</strong> Santragachi, Howrah, West Bengal</p>
+                <p><strong class="text-amber-400">Phone / WhatsApp:</strong> +91 8777802477</p>
+                <p><strong class="text-amber-400">Email:</strong> sm.udyog@yahoo.com</p>
+                <p><strong class="text-amber-400">Hours:</strong> Mon – Sat, 9:30 AM – 6:30 PM IST</p>
+            </div>
+
+            <div class="lg:col-span-7 bg-slate-50 border border-slate-200 rounded-2xl p-7">
+                <h3 class="font-heading text-xl font-bold text-navy-900 mb-4">Send Vendor / Buyer Inquiry</h3>
+                <form id="inquiryForm" class="space-y-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <input id="inqName" type="text" required placeholder="Your Name" class="w-full px-4 py-3 rounded-lg border border-slate-300 bg-white text-sm">
+                        <input id="inqCompany" type="text" required placeholder="Company / Vendor Name" class="w-full px-4 py-3 rounded-lg border border-slate-300 bg-white text-sm">
+                    </div>
+                    <input id="inqContact" type="text" required placeholder="Phone or Email" class="w-full px-4 py-3 rounded-lg border border-slate-300 bg-white text-sm">
+                    <textarea id="inqMessage" rows="4" required placeholder="Product name, quantity, or supply details..." class="w-full px-4 py-3 rounded-lg border border-slate-300 bg-white text-sm"></textarea>
+                    <button type="submit" class="w-full sm:w-auto bg-amber-600 hover:bg-amber-500 text-white font-semibold px-6 py-3 rounded-lg text-sm transition">
+                        Prepare Inquiry Summary
+                    </button>
+                </form>
+                <div id="inquiryStatus" class="hidden mt-4 p-4 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-900 text-sm"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy-950 text-slate-400 py-8 text-xs">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row justify-between items-center gap-3">
+            <span>&copy; 2026 <strong>SM UDYOG</strong> (Prop. Mrs. Munmun Debnath). All Rights Reserved.</span>
+            <span>Bargachia &amp; Santragachi, Howrah, West Bengal</span>
+        </div>
+    </footer>
+
+    <script>
+        // Brief 20-item catalog data
+        const catalogItems = [
+            { div: "Division A: Electrical, Flameproof & Mining Equipment", items: [
+                [1, "400A Industrial Plug & Socket (Prabhu Type)", "Heavy-duty 4-pin cast alloy plug and socket with locking lever."],
+                [2, "3-Phase HV Flameproof Coupler (FRP Tubes)", "Cast-iron coupler base with R-Y-B FRP tubes and terminal lugs."],
+                [3, "Flanged Cast-Iron HV Plug Cone Housing", "Conical cable entry housing with clamping collar and earthing bolt."],
+                [4, "Cast-Iron Conical Housings & Flange Rings", "Bulk matched cable entry cones and PCD-drilled mounting rings."],
+                [5, "Insulated Terminal Clamp Block Assembly", "Dual machined terminal blocks on bracket with blue thumb screw."],
+                [6, "Tinned Copper / Brass Terminal Lugs & Links", "High-conductivity electro-tinned ring and link terminals."],
+                [7, "Flameproof Junction Box & Control Enclosure", "IP65/IP66 cast-iron or LM6 aluminium enclosures for hazardous areas."],
+                [8, "Brass Double Compression Cable Glands (Ex d)", "Natural brass and nickel-plated glands for armoured cables."],
+                [9, "200A Industrial Coupler & Metal-Clad Plugs", "Multi-pin industrial power couplers with spring-loaded hinged lids."],
+                [10, "Industrial Rock Drill / Drifter Assembly", "Heavy-duty mining/drilling unit with splined output rod."]
+            ]},
+            { div: "Division B: Precision Machined Fasteners & Hardware", items: [
+                [11, "Slotted Linkage Bars with Welded Bushings", "Zinc-passivated steel bars with welded sleeves and tapped holes."],
+                [12, "Stepped & Threaded Precision Turned Pins", "Gold-passivated CNC turned studs, shafts, and centering pins."],
+                [13, "Stepped Pin with Milled Flat Slot", "Hardened machined shaft with milled locating key flat."],
+                [14, "Diamond-Knurled Brass / Steel Thumb Screws", "High-grip shoulder thumb screws for tool-free manual clamping."],
+                [15, "CNC Turned Brass Bushes, Sleeves & Collars", "Custom turned brass, bronze, and steel bushes and hex collars."],
+                [16, "Machined Lug Plates, Brackets & Springs", "Zinc-passivated cam/lug plates, bent brackets, and coil springs."],
+                [17, "Machined Aluminium Flanged Hubs / Spools", "Batch-turned flanged aluminium bobbins and housings."]
+            ]},
+            { div: "Division C: Industrial Knobs, Gears & Sealing Components", items: [
+                [18, "Industrial Clamping & Control Knobs", "12 ergonomic styles including star, wing, thumb, and T-handle knobs."],
+                [19, "Laser-Cut Toothed Index Gear Plates", "Burr-free fiber laser-cut steel spline rings with keyway notch."],
+                [20, "Cable Gland Sealing Rings & Grommet Kits", "Oil-resistant nitrile/neoprene washers and gaskets for IP65/IP66 sealing."]
+            ]}
+        ];
+
+        const catalogBody = document.getElementById('catalogBody');
+        const searchInput = document.getElementById('searchInput');
+
+        function renderCatalog(filterText = '') {
+            const q = filterText.trim().toLowerCase();
+            let html = '';
+            catalogItems.forEach(group => {
+                const matching = group.items.filter(([num, name, desc]) =>
+                    !q || name.toLowerCase().includes(q) || desc.toLowerCase().includes(q) || String(num) === q
+                );
+                if (!matching.length) return;
+                html += `<tr class="bg-amber-50 text-amber-900 font-bold text-xs uppercase tracking-wider"><td colspan="4" class="py-2.5 px-4">${group.div}</td></tr>`;
+                matching.forEach(([num, name, desc]) => {
+                    const safeName = name.replace(/'/g, "\\'");
+                    html += `
+                        <tr class="hover:bg-slate-50">
+                            <td class="py-3 px-4 font-semibold text-slate-500">${num}</td>
+                            <td class="py-3 px-4 font-semibold text-navy-900">${name}</td>
+                            <td class="py-3 px-4 text-slate-600">${desc}</td>
+                            <td class="py-3 px-4 text-right">
+                                <button type="button" onclick="selectProduct('${safeName}')" class="text-xs font-semibold text-amber-700 hover:text-amber-600 underline">
+                                    Inquire
+                                </button>
+                            </td>
+                        </tr>
+                    `;
+                });
+            });
+            catalogBody.innerHTML = html || `<tr><td colspan="4" class="py-6 px-4 text-center text-slate-500">No matching products found.</td></tr>`;
+        }
+
+        function selectProduct(name) {
+            const msg = document.getElementById('inqMessage');
+            msg.value = `Inquiry for SM UDYOG: ${name}\nQuantity: \nLocation: `;
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        searchInput.addEventListener('input', (e) => renderCatalog(e.target.value));
+
+        // Local logo preview handler
+        document.getElementById('logoInput').addEventListener('change', (e) => {
+            const file = e.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = (ev) => {
+                const img = document.getElementById('uploadedLogoImg');
+                img.src = ev.target.result;
+                img.classList.remove('hidden');
+                document.getElementById('defaultLogoSvg').classList.add('hidden');
+            };
+            reader.readAsDataURL(file);
+        });
+
+        // Inquiry form summary (no alert/confirm)
+        document.getElementById('inquiryForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('inqName').value.trim();
+            const company = document.getElementById('inqCompany').value.trim();
+            const contact = document.getElementById('inqContact').value.trim();
+            const status = document.getElementById('inquiryStatus');
+            status.classList.remove('hidden');
+            status.innerHTML = `<strong>Ready to send:</strong> Thank you, ${name} (${company}). Please email or WhatsApp your details to <strong>sm.udyog@yahoo.com</strong> or <strong>+91 8777802477</strong> (Contact: ${contact}).`;
+        });
+
+        renderCatalog();
+        lucide.createIcons();
+    </script>
+</body>
+</html>
